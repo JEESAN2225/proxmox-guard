@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxmox-guard"
+version = "1.0.0"
+description = "Read-only security audit for a Proxmox VE node: 2FA, API tokens, firewall, backups, cluster, risky VMs and containers. No dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jeesan Tolentinu" }]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["proxmox", "pve", "security", "audit", "hardening", "sysadmin"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://github.com/JEESAN2225/proxmox-guard"
+Issues = "https://github.com/JEESAN2225/proxmox-guard/issues"
+
+[project.scripts]
+proxmox-guard = "proxmoxguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
